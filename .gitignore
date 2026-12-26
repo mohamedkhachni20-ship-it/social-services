@@ -1,0 +1,33 @@
+# Environment files (sensitive data)
+.env
+.env.*
+!.env.example
+*.env
+
+# Backend (Java / Spring Boot / Maven)
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.mvn/
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# Frontend (Next.js / Node / React)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+frontend/*.tsbuildinfo
+
+# Logs & System
+*.log
+.DS_Store
+Thumbs.db
+**/uploads/
+backend/project.txt
+*.sql
+*.db
+*.pem
+*.key
